@@ -1,0 +1,16 @@
+{
+  "custom_nodes": [
+    {
+      "author": "runtime",
+      "title": "Runtime Node",
+      "id": "node-runtime-b4c1d7cf",
+      "reference": "https://github.com/LVFENGCHUN/node-runtime-b4c1d7cf",
+      "files": [
+        "https://github.com/LVFENGCHUN/node-runtime-b4c1d7cf"
+      ],
+      "repository": "https://github.com/LVFENGCHUN/node-runtime-b4c1d7cf",
+      "install_type": "git-clone",
+      "description": "runtime helper"
+    }
+  ]
+}
